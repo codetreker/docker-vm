@@ -10,7 +10,7 @@ RUN apt-get update \
     && apt-get install -y apt-utils unminimize \
     && apt-get upgrade -y \
     && echo y | unminimize \
-    && apt-get install -y systemd openssh-server ubuntu-minimal net-tools curl vim git bash-completion lsof dnsutils python3-pip tmux jq sqlite3 gh yq\
+    && apt-get install -y systemd openssh-server ubuntu-minimal net-tools curl vim git bash-completion lsof dnsutils python3-pip tmux jq sqlite3 gh yq cron\
         && apt-get autoremove -y \
         && apt-get clean
 
